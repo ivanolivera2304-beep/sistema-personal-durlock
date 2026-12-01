@@ -1,0 +1,12 @@
+{
+  "name": "el-especialista",
+  "version": "0.2.0",
+  "private": true,
+  "scripts": {
+    "build": "node build.cjs",
+    "start": "node server.cjs"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}
