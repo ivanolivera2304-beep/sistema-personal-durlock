@@ -3,3 +3,6 @@ Descomprimir y subir los archivos a la raíz de sistema-durloc (main). En Vercel
 
 ## Railway (nuevo repositorio)
 Subir el contenido del ZIP a la raíz de un repositorio privado nuevo. En Railway elegir New Project > Deploy from GitHub repo y seleccionar ese repositorio. railway.json configura Railpack, compilación, inicio y healthcheck. En Settings > Networking generar un dominio público. No requiere variables de entorno; Railway asigna PORT. Para probar localmente: npm ci, npm run build, npm start, abrir http://localhost:3000. Esta versión es una demo local, no un sistema multiusuario. No contiene credenciales ni conecta una base de datos. No se ha ejecutado un despliegue real ni un escaneo remoto de Railway.
+
+## Versión 0.3
+Menú consolidado y asistente de proyectos con esquemas conceptuales, cantidades manuales y transferencia al carrito. Datos locales; no usar para operaciones reales compartidas.
